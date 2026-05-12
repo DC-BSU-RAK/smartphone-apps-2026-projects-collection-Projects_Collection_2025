@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#1A1A1D"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EXCUSE_GENERATOR_v1.0"
+        android:textColor="#00FF00"
+        android:textSize="20sp"
+        android:fontFamily="monospace"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvScreen"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:background="#0D0D0D"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Construct excuse..."
+        android:textColor="#00FF00"
+        android:textSize="22sp"
+        android:fontFamily="monospace"
+        android:textStyle="bold" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:columnCount="3"
+        android:rowCount="4"
+        android:alignmentMode="alignBounds"
+        android:useDefaultMargins="true">
+
+        <Button android:id="@+id/btnUnity" android:text="Unity" android:fontFamily="monospace" android:backgroundTint="#4E4E50" android:textColor="#FFFFFF"/>
+        <Button android:id="@+id/btnCrash" android:text="Crashed" android:fontFamily="monospace" android:backgroundTint="#4E4E50" android:textColor="#FFFFFF"/>
+        <Button android:id="@+id/btnBecause" android:text="Because" android:fontFamily="monospace" android:backgroundTint="#4E4E50" android:textColor="#FFFFFF"/>
+
+        <Button android:id="@+id/btnAsset" android:text="Asset" android:fontFamily="monospace" android:backgroundTint="#4E4E50" android:textColor="#FFFFFF"/>
+        <Button android:id="@+id/btnBug" android:text="Bug" android:fontFamily="monospace" android:backgroundTint="#4E4E50" android:textColor="#FFFFFF"/>
+        <Button android:id="@+id/btnLag" android:text="Lag" android:fontFamily="monospace" android:backgroundTint="#4E4E50" android:textColor="#FFFFFF"/>
+
+        <Button android:id="@+id/btnCoffee" android:text="Coffee" android:fontFamily="monospace" android:backgroundTint="#4E4E50" android:textColor="#FFFFFF"/>
+        <Button android:id="@+id/btnSpill" android:text="Spilled" android:fontFamily="monospace" android:backgroundTint="#4E4E50" android:textColor="#FFFFFF"/>
+        <Button android:id="@+id/btnClear" android:text="CLEAR" android:fontFamily="monospace" android:backgroundTint="#C3073F" android:textColor="#FFFFFF"/>
+
+        <Button android:id="@+id/btnGenerate" android:text="=" android:layout_columnSpan="3" android:layout_gravity="fill_horizontal" android:backgroundTint="#00FF00" android:textColor="#000000" android:textSize="24sp" android:textStyle="bold"/>
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#2C2C2C"
+        android:textColor="#00FF00"
+        android:fontFamily="monospace"
+        android:text="System Info (Modal)" />
+
+</LinearLayout>
